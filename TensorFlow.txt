@@ -1,0 +1,59 @@
+TensorFlow
+=>TensorFlow is an open-source machine learning (ML)
+and deep learning framework developed by Google,
+and its JavaScript library is called TensorFlow.js.
+
+
+=>TensorFlow lets you build, train, and use AI/ML models to learn from data and make predictions. 
+what do its TensorFlow
+
+AI: is a technology that gives computers the ability to think, learn, and make decisions like humans.
+ML: Machine Learning is a technology that gives computers the ability to learn from data and make decisions on their own.
+Model: A model is a program that learns from data to make predictions or decisions.
+Deep Learning: is an advanced type of Machine Learning that learns complex patterns from data using neural networks.
+What TensorFlow does.
+AI Deployment: runs AI on web, mobile
+Neural Networks: – designs AI models
+Predictions: predicts future or unknown data
+Image Classification: classifies and labels images or objects
+Speech/Voice Recognition: understands voice
+
+
+=>simple TensorFlow.js program that works in
+ browser or Node.js to create a tensor and do a basic operation:
+
+use link official:https://www.tensorflow.org/js/tutorials/setup
+
+ // Create two tensors
+    const a = tf.tensor([1, 2, 3]);
+    const b = tf.tensor([4, 5, 6]);
+
+    // Add the tensors
+    const sum = a.add(b);
+
+    // Print the result
+    sum.print(); // Output: [5, 7, 9]
+
+
+
+use node.js : npm install @tensorflow/tfjs
+
+
+const tf = require('@tensorflow/tfjs');
+
+
+const a = tf.tensor([1, 2, 3]);
+const b = tf.tensor([1, 2, 3]);
+
+const sum = a.add(b);
+sum.print(); // Output: [2, 4, 6]
+
+
+
+
+
+
+
+
+
+
